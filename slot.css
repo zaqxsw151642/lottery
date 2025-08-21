@@ -1,0 +1,148 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background: #222;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.logo {
+  font-size: 24px;
+}
+
+.score {
+  font-size: 18px;
+}
+
+/* Slot Machine */
+.slot-machine {
+  text-align: center;
+  padding: 30px;
+}
+
+.slots {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.slot {
+  font-size: 60px;
+  width: 80px;
+  height: 80px;
+  margin: 0 10px;
+  background: #333;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 10px #000;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  background: #f39c12;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #e67e22;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+/* Betting */
+.bet-section {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+select {
+  padding: 5px 10px;
+  margin-left: 10px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  color: #aaa;
+}
+/* แอนิเมชันการหมุน */
+@keyframes spinEffect {
+  0%   { transform: rotateX(0deg); }
+  50%  { transform: rotateX(360deg); }
+  100% { transform: rotateX(0deg); }
+}
+
+.slot.spinning {
+  animation: spinEffect 0.5s ease-in-out;
+}
+/* ฟรีสปิน */
+#freeSpinCount {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* ประวัติการหมุน */
+.history {
+  margin-top: 30px;
+  text-align: left;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 5px #000;
+}
+
+.history h3 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #f39c12;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.history li {
+  padding: 5px 0;
+  border-bottom: 1px solid #333;
+  font-size: 14px;
+}
+button.reset {
+  background: #c0392b;
+  margin-left: 10px;
+}
+
+button.reset:hover {
+  background: #e74c3c;
+}

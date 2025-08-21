@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>สล็อตแมชชีน</title>
+  <link rel="stylesheet" href="slot.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🎰 สล็อตแมชชีน</div>
+    <div class="score">คะแนน: <span id="score">1000</span></div>
+    <li><a href ="index.html">armlnwza</a></li>
+  </nav>
+
+  <!-- Main Slot Machine -->
+  <div class="slot-machine">
+    <h1>ทดลองโชคของคุณ!</h1>
+
+    <!-- การเลือกเดิมพัน -->
+    <div class="bet-section">
+      <label for="betAmount">เดิมพัน:</label>
+      <select id="betAmount">
+        <option value="10">10</option>
+        <option value="50">50</option>
+        <option value="100">100</option>
+      </select>
+    </div>
+
+    <div class="slots">
+      <div class="slot" id="slot1">🍒</div>
+      <div class="slot" id="slot2">🍋</div>
+      <div class="slot" id="slot3">🍊</div>
+    </div>
+<!-- แสดงจำนวนฟรีสปิน -->
+<p id="freeSpinCount">🎁 ฟรีสปิน: <span id="freeSpins">0</span></p>
+
+<!-- ประวัติการหมุน -->
+<div class="history">
+  <h3>🧾 ประวัติการหมุน</h3>
+  <ul id="historyList"></ul>
+</div>
+
+    <button id="spinButton">หมุน!</button>
+ <div class="button-group">
+  <button id="resetButton" class="reset">รีเซ็ตเกม</button>
+</div>
+
+    <p id="result"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 สล็อตแมชชีนจำลอง | arm</p>
+  </footer>
+
+  <script src="slot.js"></script>
+</body>
+</html>
